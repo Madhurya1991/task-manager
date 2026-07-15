@@ -1,0 +1,16 @@
+# Backend (.NET)
+backend/**/bin/
+backend/**/obj/
+backend/TaskManager.API/tasks.db
+backend/TaskManager.API/tasks.db-shm
+backend/TaskManager.API/tasks.db-wal
+
+# Frontend (Node / Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Editor / tooling
+.claude/
+
+# OS
+.DS_Store
